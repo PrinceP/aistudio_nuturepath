@@ -1,0 +1,8 @@
+{
+  "name": "Nurture Path",
+  "description": "A comprehensive, AI-powered parenting companion that grows with your family. providing personalized advice for mothers, fathers, and children.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
